@@ -1,8 +1,8 @@
 { "addons": { 
     "hareruya-tracker@ReplicaScanner.dev": { 
         "updates": [
-            { "version": "0.3.1", "update_link": "https://Vlastier.github.io/sunnystore-updates/hareruya-0.3.1.xpi" },
-            { "version": "0.5.0", "update_link": "https://Vlastier.github.io/sunnystore-updates/hareruya-0.5.1.xpi" }
+            { "version": "0.3.1", "update_link": "https://Vlastier.github.io/sunnystore-updates/tracker-0.3.1.xpi" },
+            { "version": "0.5.0", "update_link": "https://Vlastier.github.io/sunnystore-updates/tracker-0.5.1.xpi" }
             ]   
         } 
     } 
